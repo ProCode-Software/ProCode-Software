@@ -43,8 +43,8 @@
 - **[🧩 VSXTools](https://github.com/ProCode-Software/vsxtools)** - A CLI providing utilities for VSCode extension development
 - **[✝️ BiblePuzzle](https://github.com/ProCode-Software/BiblePuzzle)** - Bible typing game
 - **[🔨 Forge](https://github.com/ProCode-Software/Forge)** - Roblox UI framework
-- **[🗻 Frost Theme](https://github.com/ProCode-Software/vscode-themes)** - An arctic, bluish VSCode theme (more themes in this repo)
-- **[🪐 Jupyter-Slides](https://github.com/ProCode-Software/jupyter-slides)** - Jupyter Notebook-to-Presentation app
+- **[🗻 Frost Theme](https://github.com/ProCode-Software/frost-theme)** - An arctic, editor VSCode theme
+- **[🪐 Jupyter-Slides](https://github.com/ProCode-Software/jupyter-slides)** - Jupyter Notebook-to-Presentation CLI with HTTP server
 - **[🗃️ ProcoSort](https://github.com/ProCode-Software/procosort)** - My fast topological sort algorithm (benchmarks performed in [TopoBench](https://github.com/ProCode-Software/TopoBench))
 - **[🖥️ LunalUI Widgets](https://github.com/ProCode-Software/LunalUIWidgets)** - [Rainmeter](https://www.rainmeter.net/) skin I made 5 years ago
 
